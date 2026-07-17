@@ -24,9 +24,18 @@ Raw data often has inconsistencies. I performed the following cleaning steps:
 
 ## Data Visualization (EDA)
 I created three charts to understand the data:
-- `income_vs_purchase.png`- Shows that higher-income customers buy more bikes.
-- `commute_vs_purchase.png`- Shows that people with commutes under 2 miles are the main bike buyers.
-- `correlation_heatmap.png`- Shows which numeric factors are most connected to bike purchases.
+### 1. Income vs Bike Purchase
+Higher-income customers tend to buy bikes more often.
+![Income vs Bike Purchase](income_vs_purchase.png)
+
+### 2. Commute Distance vs Bike Purchase
+People with commutes under 2 miles are the primary bike buyers.
+![Commute Distance vs Purchase](commute_vs_purchase.png)
+
+### 3. Correlation Heatmap
+This shows which numeric factors are most strongly connected to bike purchases.
+![Correlation Heatmap](correlation_heatmap.png)
+
 
 ## Machine Learning Approach
 - **Algorithm:** Decision Tree classifier (max depth = 5) because it is easy to understand and prevents overfitting.
