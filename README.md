@@ -1,4 +1,5 @@
 # Bike Sales Prediction Project
+![Bike Banner](https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=800)
 
 ## Project Overview
 
